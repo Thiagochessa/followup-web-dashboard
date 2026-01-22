@@ -1,0 +1,11 @@
+# ambiente
+.venv/
+__pycache__/
+
+# dados
+*.xlsx
+*.csv
+*.parquet
+
+# outros
+.env

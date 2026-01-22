@@ -1,11 +1,9 @@
-# ambiente
+# Virtual env
 .venv/
-__pycache__/
 
-# dados
-*.xlsx
-*.csv
-*.parquet
+# Real / generated data
+Followupbase.xlsx
+followup_FINAL.parquet
 
-# outros
-.env
+# Allow example data
+!Followupbase_EXAMPLE.xlsx

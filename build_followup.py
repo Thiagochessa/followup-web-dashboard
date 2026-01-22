@@ -7,7 +7,7 @@ import datetime as dt
 # CONFIG
 # =====================
 BASE_DIR = Path(__file__).parent
-FOLLOWUP_PATH = BASE_DIR / "Followupbase.xlsx"
+FOLLOWUP_PATH = BASE_DIR / "Followupbase_EXAMPLE.xlsx"
 OUT_PARQUET = BASE_DIR / "followup_FINAL.parquet"
 
 print("Lendo Followupbase.xlsx...")
